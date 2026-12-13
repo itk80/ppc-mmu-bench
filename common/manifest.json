@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "page_size": 4096,
+  "sizes": [4096, 16384, 65536, 262144, 1048576, 4194304, 16777216, 33554432, 67108864, 134217728],
+  "tests": {
+    "G01": {"name": "one_page_read", "unit": "ns/access", "size": 4096},
+    "G02": {"name": "one_page_write", "unit": "ns/access", "size": 4096},
+    "G03": {"name": "stream_read", "unit": "MiB/s"},
+    "G04": {"name": "stream_write", "unit": "MiB/s"},
+    "G05": {"name": "permuted_read", "unit": "ns/access"},
+    "G06": {"name": "permuted_write", "unit": "ns/access"},
+    "G07": {"name": "dependent_cycle", "unit": "ns/access"},
+    "G08": {"name": "two_passes", "unit": "ns/access", "iterations": 1},
+    "G09": {"name": "alloc_free", "unit": "ns/pair"},
+    "G10": {"name": "task_switch", "unit": "ns/pair", "size": 4096},
+    "G11": {"name": "word_copy_payload", "unit": "MiB/s"},
+    "G12": {"name": "paged_code", "unit": "ns/call"}
+  }
+}
