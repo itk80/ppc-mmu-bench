@@ -75,6 +75,11 @@ Timing uses the PowerPC timebase and the frequency the OS reports (`GCIT_TimeBas
 emulator, check that this frequency is right before trusting absolute numbers: time a long run
 against a clock outside the machine.
 
+## Published results
+
+[Blizzard PPC, Raspberry Pi 4 and Raspberry Pi 5 compared](results/README.md) ([po polsku](results/README.pl.md)).
+`tools/compare.py` puts any number of result files side by side.
+
 ## Building
 
 Needs the AmigaOS 4 SDK (from Hyperion Entertainment) and a stock PowerPC cross GCC with binutils
