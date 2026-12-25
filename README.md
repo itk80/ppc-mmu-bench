@@ -1,5 +1,9 @@
 # ppc-mmu-bench
 
+> **This repository is archived.** The benchmark is now part of
+> [AmiPi603](https://github.com/itk80/AmiPi603), where it continues as PiBench (Workbench) and GuestBench (Shell)
+> and ships with the AmiPi603 programs from the release after 0.4.0. What is here stays as version 0.1.0.
+
 A small benchmark for AmigaOS 4.1 that measures what a PowerPC system spends on memory access,
 address translation (MMU/TLB), memory allocation, task switching and code spread over many pages.
 It was written to compare emulated PowerPC machines with each other and with real PowerPC hardware.
